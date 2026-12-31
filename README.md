@@ -14,6 +14,7 @@ No Apple or Broadcom firmware is included. The iPod uses its own copies.
 | wpa_supplicant 2.11, libnl 3.11 | BSD, LGPL-2.1 | https://w1.fi, https://github.com/thom311/libnl, build script in `source/kernel/build-wpa.sh` |
 | `n72-player`: FFmpeg 7.1.2 | LGPL-2.1+ | https://ffmpeg.org/releases/ffmpeg-7.1.2.tar.xz, with everything in `source/player` to rebuild it |
 | `tidepool`: LVGL 9.2.2, Mbed TLS 3.6.8, TweetNaCl, Noto fonts | MIT, Apache-2.0, public domain, OFL-1.1 | https://github.com/lvgl/lvgl, https://github.com/Mbed-TLS/mbedtls, https://tweetnacl.cr.yp.to, https://github.com/notofonts |
+| TV browser (`source/browser`, not in a release yet): stb_image, Mozilla's certificate list | MIT or public domain, MPL-2.0 | https://github.com/nothings/stb, https://github.com/certifi/python-certifi, protocol after https://github.com/postlund/pyatv (MIT) |
 
 ## Building from this source
 Run everything in `source/`. It needs podman and git.
