@@ -1,0 +1,5 @@
+FROM registry.fedoraproject.org/fedora:44
+RUN dnf -y --setopt=install_weak_deps=False --setopt=tsflags=nodocs install gcc make sdl2-compat-devel ccache && dnf clean all
+RUN dnf -y --setopt=install_weak_deps=False install libasan libubsan && dnf clean all
+RUN dnf -y --setopt=install_weak_deps=False install qemu-user-static-arm file binutils && dnf clean all
+RUN dnf -y --setopt=install_weak_deps=False install openssl diffutils && dnf clean all

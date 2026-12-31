@@ -1,0 +1,2 @@
+FROM localhost/tidepool-build:latest
+RUN dnf -y -q install bc bison flex perl-interpreter perl-Getopt-Long perl-File-Basename openssl openssl-devel elfutils-libelf-devel cpio diffutils findutils lz4 && dnf clean all -q
