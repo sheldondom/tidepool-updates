@@ -1,0 +1,17 @@
+# Runs in the public project when the private one hands over an update (branch "update"): makes it the latest release.
+name: Publish
+on:
+  push:
+    branches: [update]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          files=$(ls manifest manifest.sig tidepool n72-player system-manifest system-manifest.sig system 2>/dev/null)
+          gh release create "$(cat TAG)" --title "$(cat TITLE)" --notes "Signed update for Tidepool on the iPod touch 2G. Sources: see the main branch." --latest $files
